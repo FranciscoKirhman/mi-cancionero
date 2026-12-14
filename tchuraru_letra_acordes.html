@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Tchuraru · Letra y acordes</title>
+<style>
+:root{color-scheme:light;--bg:#fffefa;--ink:#202923;--green:#185b43;--mint:#edf5ef;--line:#e1e7e0;--muted:#6a736e}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-text-size-adjust:100%}
+main{width:min(100%,760px);margin:0 auto;padding:28px 17px 90px}
+h1{font-size:29px;letter-spacing:-.04em;line-height:1.15;margin:0 0 7px}
+.hint{color:var(--muted);font-size:13px;margin:0 0 28px}
+.part{padding-bottom:18px;margin:0 0 22px;border-bottom:1px solid var(--line)}
+.part:last-child{border:0}
+h2{color:#6c776f;font-size:11px;text-transform:uppercase;letter-spacing:.12em;font-weight:700;margin:0 0 15px}
+.song-line{display:flex;align-items:flex-start;flex-wrap:wrap;gap:11px 9px;margin:0 0 14px}
+.unit{display:inline-flex;flex-direction:column;gap:5px;max-width:100%;min-width:52px;align-items:flex-start}
+a.chord{display:inline-block;color:var(--green);text-decoration:none;font-size:14px;line-height:22px;font-weight:750;padding:2px 7px;min-height:28px;background:var(--mint);border:1px solid #c9ded0;border-radius:6px;white-space:nowrap}
+a.chord:active{background:#ccebd9}
+a:focus-visible{outline:3px solid #8cbca0;outline-offset:3px}
+.lyric{font-size:16px;line-height:1.37;white-space:pre-wrap;overflow-wrap:break-word}
+.lyric.empty{height:22px}
+.chord-sheet{display:none;position:fixed;inset:0;z-index:50;align-items:center;justify-content:center;padding:15px}
+.chord-sheet:target{display:flex}
+.sheet-backdrop{position:absolute;inset:0;background:rgba(16,27,18,.66)}
+.sheet-panel{position:relative;background:white;border-radius:18px;width:min(100%,380px);max-height:90dvh;overflow-y:auto;padding:22px 20px 18px;box-shadow:0 10px 40px #0004}
+.sheet-head{display:flex;justify-content:space-between;align-items:flex-start;gap:15px}
+.sheet-head h3{font-size:29px;letter-spacing:-.045em;margin:0 0 4px}
+.shape{color:var(--muted);font-size:15px;font-family:ui-monospace,Menlo,monospace}
+a.close{width:36px;height:36px;line-height:34px;text-align:center;display:block;background:#e9eee9;border-radius:50%;font-size:26px;color:#34433a;text-decoration:none}
+.sheet-panel svg{display:block;width:100%;max-width:285px;height:auto;margin:8px auto -1px}
+.note{margin:2px 0 4px;text-align:center;color:#67726a;font-size:12px;line-height:1.5}
+.note strong{color:#435148}
+@media (min-width:600px){main{padding:38px 35px 90px}.song-line{gap:16px 15px}.unit{min-width:65px}.lyric{font-size:17px}}
+@media (max-width:390px){.song-line{column-gap:7px}.unit{min-width:43px}.lyric{font-size:15px}a.chord{font-size:13px;padding:2px 6px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+#booknav{display:flex;justify-content:space-between;gap:4px;flex-wrap:wrap;margin:0 auto 14px;max-width:1050px}
+ #booknav a{display:flex;align-items:center;min-height:44px;font:600 15px system-ui;padding:0 10px;border:1px solid currentColor;color:inherit;text-decoration:none;border-radius:10px}
+ #booktop{scroll-margin-top:150px}
+ #booknav{position:sticky;top:env(safe-area-inset-top,0px);background:#faf4e6;color:#463820;z-index:32;padding:4px;border-radius:12px}
+ html body main nav[aria-label="Secciones"],body .toolbar:has(nav){top:calc(52px + env(safe-area-inset-top,0px))}
+ html body [id]:is(section,article,header,h2,div){scroll-margin-top:155px}
+ textarea{font-size:16px!important}
+ @media print{#booknav{display:none}}
+ html{scroll-behavior:auto!important}</style>
+</head><body>
+<main id="cancion"><div id="booktop"></div><div id="booknav"><a href="./">‹ Mi cancionero</a><a href="#booktop">↑ Inicio de hoja</a></div>
+<h1>Tchuraru</h1>
+<p class="hint">Toca un acorde para ver dónde poner los dedos en la guitarra.</p>
+<section class="part" aria-label="Intro"><h2>Intro</h2>
+<div class="song-line">
+<span class="unit"><a class="chord" href="#acorde-gm7" aria-label="Ver acorde GM7">GM7</a><span class="lyric">Tchuraru,</span></span>
+<span class="unit"><a class="chord" href="#acorde-gm6" aria-label="Ver acorde Gm6">Gm6</a><span class="lyric empty"></span></span>
+<span class="unit"><a class="chord" href="#acorde-bm7" aria-label="Ver acorde Bm7">Bm7</a><span class="lyric">tchuraru</span></span>
+<span class="unit"><a class="chord" href="#acorde-d79" aria-label="Ver acorde D7(9)">D7(9)</a><span class="lyric">raioruna</span></span>
+</div>
+<div class="song-line">
+<span class="unit"><a class="chord" href="#acorde-gm7" aria-label="Ver acorde GM7">GM7</a><span class="lyric">tchuraru</span></span>
+<span class="unit"><a class="chord" href="#acorde-gm6" aria-label="Ver acorde Gm6">Gm6</a><span class="lyric empty"></span></span>
+<span class="unit"><a class="chord" href="#acorde-bm7" aria-label="Ver acorde Bm7">Bm7</a><span class="lyric empty"></span></span>
+<span class="unit"><a class="chord" href="#acorde-d79" aria-label="Ver acorde D7(9)">D7(9)</a><span class="lyric">raiaaa</span></span>
+</div>
+<div class="song-line">
+<span class="unit"><a class="chord" href="#acorde-gm7" aria-label="Ver acorde GM7">GM7</a><span class="lyric">Tchuraru,</span></span>
+<span class="unit"><a class="chord" href="#acorde-gm6" aria-label="Ver acorde Gm6">Gm6</a><span class="lyric empty"></span></span>
+<span class="unit"><a class="chord" href="#acorde-bm7" aria-label="Ver acorde Bm7">Bm7</a><span class="lyric">tchuraru</span></span>
+<span class="unit"><a class="chord" href="#acorde-d79" aria-label="Ver acorde D7(9)">D7(9)</a><span class="lyric">raioruna</span></span>
+</div>
+<div class="song-line">
+<span class="unit"><a class="chord" href="#acorde-gm7" aria-label="Ver acorde GM7">GM7</a><span class="lyric">tchuraru</span></span>
+<span class="unit"><a class="chord" href="#acorde-gm6" aria-label="Ver acorde Gm6">Gm6</a><span class="lyric empty"></span></span>
+<span class="unit"><a class="chord" href="#acorde-bm7" aria-label="Ver acorde Bm7">Bm7</a><span class="lyric empty"></span></span>
+<span class="unit"><a class="chord" href="#acorde-d79" aria-label="Ver acorde D7(9)">D7(9)</a><span class="lyric">raiaaa</span></span>
+</div>
+</section>
+<section class="part" aria-label="Verso"><h2>Verso</h2>
+<div class="song-line">
+<span class="unit"><a class="chord" href="#acorde-gm7" aria-label="Ver acorde GM7">GM7</a><span class="lyric">Tem quem sim</span></span>
+<span class="unit"><a class="chord" href="#acorde-gm6" aria-label="Ver acorde Gm6">Gm6</a><span class="lyric empty"></span></span>
+<span class="unit"><a class="chord" href="#acorde-bm7" aria-label="Ver acorde Bm7">Bm7</a><span class="lyric">Tem quem</span></span>
+<span class="unit"><a class="chord" href="#acorde-d79" aria-label="Ver acorde D7(9)">D7(9)</a><span class="lyric">não</span></span>
+</div>
+<div class="song-line">
+<span class="unit"><a class="chord" href="#acorde-gm7" aria-label="Ver acorde GM7">GM7</a><span class="lyric">Quero encontrar</span></span>
+<span class="unit"><a class="chord" href="#acorde-gm6" aria-label="Ver acorde Gm6">Gm6</a><span class="lyric empty"></span></span>
+<span class="unit"><a class="chord" href="#acorde-bm7" aria-label="Ver acorde Bm7">Bm7</a><span class="lyric">a solução</span></span>
+<span class="unit"><a class="chord" href="#acorde-d79" aria-label="Ver acorde D7(9)">D7(9)</a><span class="lyric empty"></span></span>
+</div>
+<div class="song-line">
+<span class="unit"><a class="chord" href="#acorde-gm7" aria-label="Ver acorde GM7">GM7</a><span class="lyric">Tem quem sai</span></span>
+<span class="unit"><a class="chord" href="#acorde-gm6" aria-label="Ver acorde Gm6">Gm6</a><span class="lyric empty"></span></span>
+<span class="unit"><a class="chord" href="#acorde-bm7" aria-label="Ver acorde Bm7">Bm7</a><span class="lyric">Tem quem não</span></span>
+<span class="unit"><a class="chord" href="#acorde-d79" aria-label="Ver acorde D7(9)">D7(9)</a><span class="lyric">tem</span></span>
+</div>
+<div class="song-line">
+<span class="unit"><a class="chord" href="#acorde-gm7" aria-label="Ver acorde GM7">GM7</a><span class="lyric">Tem mais</span></span>
+<span class="unit"><a class="chord" href="#acorde-gm6" aria-label="Ver acorde Gm6">Gm6</a><span class="lyric">ainda não</span></span>
+<span class="unit"><a class="chord" href="#acorde-bm7" aria-label="Ver acorde Bm7">Bm7</a><span class="lyric">passou</span></span>
+</div>
+</section>
+<section class="part" aria-label="Estribillo"><h2>Estribillo</h2>
+<div class="song-line">
+<span class="unit"><a class="chord" href="#acorde-d79" aria-label="Ver acorde D7(9)">D7(9)</a><span class="lyric">O amor tem no</span></span>
+<span class="unit"><a class="chord" href="#acorde-gm7" aria-label="Ver acorde GM7">GM7</a><span class="lyric">sofrer</span></span>
+</div>
+<div class="song-line">
+<span class="unit"><a class="chord" href="#acorde-gm6" aria-label="Ver acorde Gm6">Gm6</a><span class="lyric">Um bom motivo para</span></span>
+<span class="unit"><a class="chord" href="#acorde-bm7" aria-label="Ver acorde Bm7">Bm7</a><span class="lyric">cantar</span></span>
+</div>
+<div class="song-line">
+<span class="unit"><a class="chord" href="#acorde-d79" aria-label="Ver acorde D7(9)">D7(9)</a><span class="lyric">Cada um</span></span>
+<span class="unit"><a class="chord" href="#acorde-gm7" aria-label="Ver acorde GM7">GM7</a><span class="lyric">tem seu porque</span></span>
+<span class="unit"><a class="chord" href="#acorde-gm6" aria-label="Ver acorde Gm6">Gm6</a><span class="lyric">Tem mais um pouco pra</span></span>
+<span class="unit"><a class="chord" href="#acorde-bm7" aria-label="Ver acorde Bm7">Bm7</a><span class="lyric">contar</span></span>
+</div>
+<div class="song-line">
+<span class="unit"><a class="chord" href="#acorde-d79" aria-label="Ver acorde D7(9)">D7(9)</a><span class="lyric">O amor tem no</span></span>
+<span class="unit"><a class="chord" href="#acorde-gm7" aria-label="Ver acorde GM7">GM7</a><span class="lyric">sofrer</span></span>
+</div>
+<div class="song-line">
+<span class="unit"><a class="chord" href="#acorde-gm6" aria-label="Ver acorde Gm6">Gm6</a><span class="lyric">Um bom motivo para</span></span>
+<span class="unit"><a class="chord" href="#acorde-bm7" aria-label="Ver acorde Bm7">Bm7</a><span class="lyric">cantar</span></span>
+</div>
+<div class="song-line">
+<span class="unit"><a class="chord" href="#acorde-d79" aria-label="Ver acorde D7(9)">D7(9)</a><span class="lyric">Cada um</span></span>
+<span class="unit"><a class="chord" href="#acorde-gm7" aria-label="Ver acorde GM7">GM7</a><span class="lyric">tem seu porque</span></span>
+<span class="unit"><a class="chord" href="#acorde-gm6" aria-label="Ver acorde Gm6">Gm6</a><span class="lyric">Tem mais um pouco pra</span></span>
+<span class="unit"><a class="chord" href="#acorde-bm7" aria-label="Ver acorde Bm7">Bm7</a><span class="lyric">contar</span></span>
+</div>
+</section>
+<section class="part" aria-label="Mariana"><h2>Mariana</h2>
+<div class="song-line">
+<span class="unit"><a class="chord" href="#acorde-f79" aria-label="Ver acorde F7(9)">F7(9)</a><span class="lyric">Mari-</span></span>
+<span class="unit"><a class="chord" href="#acorde-e79" aria-label="Ver acorde E7(9)">E7(9)</a><span class="lyric">ana</span></span>
+<span class="unit"><a class="chord" href="#acorde-em79" aria-label="Ver acorde Em7(9)">Em7(9)</a><span class="lyric">vai</span></span>
+<span class="unit"><a class="chord" href="#acorde-fs7s5" aria-label="Ver acorde F#7(#5)">F#7(#5)</a><span class="lyric">Juliana</span></span>
+<span class="unit"><a class="chord" href="#acorde-bm7" aria-label="Ver acorde Bm7">Bm7</a><span class="lyric">vem</span></span>
+</div>
+<div class="song-line">
+<span class="unit"><a class="chord" href="#acorde-d79" aria-label="Ver acorde D7(9)">D7(9)</a><span class="lyric">Pedro se</span></span>
+<span class="unit"><a class="chord" href="#acorde-abm7b5" aria-label="Ver acorde Abm7(b5)">Abm7(b5)</a><span class="lyric">distrai</span></span>
+<span class="unit"><a class="chord" href="#acorde-gm6" aria-label="Ver acorde Gm6">Gm6</a><span class="lyric">Ana sem</span></span>
+<span class="unit"><a class="chord" href="#acorde-bm7" aria-label="Ver acorde Bm7">Bm7</a><span class="lyric">ninguém</span></span>
+</div>
+<div class="song-line">
+<span class="unit"><a class="chord" href="#acorde-f79" aria-label="Ver acorde F7(9)">F7(9)</a><span class="lyric">Io-</span></span>
+<span class="unit"><a class="chord" href="#acorde-e79" aria-label="Ver acorde E7(9)">E7(9)</a><span class="lyric">landa</span></span>
+<span class="unit"><a class="chord" href="#acorde-em79" aria-label="Ver acorde Em7(9)">Em7(9)</a><span class="lyric">faz</span></span>
+<span class="unit"><a class="chord" href="#acorde-fs7s5" aria-label="Ver acorde F#7(#5)">F#7(#5)</a><span class="lyric">Carolina</span></span>
+<span class="unit"><a class="chord" href="#acorde-bm7" aria-label="Ver acorde Bm7">Bm7</a><span class="lyric">tem</span></span>
+</div>
+<div class="song-line">
+<span class="unit"><a class="chord" href="#acorde-d79" aria-label="Ver acorde D7(9)">D7(9)</a><span class="lyric">Luciano</span></span>
+<span class="unit"><a class="chord" href="#acorde-abm7b5" aria-label="Ver acorde Abm7(b5)">Abm7(b5)</a><span class="lyric">mais</span></span>
+<span class="unit"><a class="chord" href="#acorde-gm6" aria-label="Ver acorde Gm6">Gm6</a><span class="lyric">Vera não</span></span>
+<span class="unit"><a class="chord" href="#acorde-bm7" aria-label="Ver acorde Bm7">Bm7</a><span class="lyric">convém</span></span>
+</div>
+</section>
+<section class="part" aria-label="Instrumental"><h2>Instrumental</h2>
+<div class="song-line">
+<span class="unit"><a class="chord" href="#acorde-d79" aria-label="Ver acorde D7(9)">D7(9)</a><span class="lyric empty"></span></span>
+<span class="unit"><a class="chord" href="#acorde-gm7" aria-label="Ver acorde GM7">GM7</a><span class="lyric empty"></span></span>
+</div>
+</section>
+<section class="part" aria-label="Intro"><h2>Intro</h2>
+<div class="song-line">
+<span class="unit"><a class="chord" href="#acorde-gm7" aria-label="Ver acorde GM7">GM7</a><span class="lyric">Tchuraru,</span></span>
+<span class="unit"><a class="chord" href="#acorde-gm6" aria-label="Ver acorde Gm6">Gm6</a><span class="lyric empty"></span></span>
+<span class="unit"><a class="chord" href="#acorde-bm7" aria-label="Ver acorde Bm7">Bm7</a><span class="lyric">tchuraru</span></span>
+<span class="unit"><a class="chord" href="#acorde-d79" aria-label="Ver acorde D7(9)">D7(9)</a><span class="lyric">raioruna</span></span>
+</div>
+<div class="song-line">
+<span class="unit"><a class="chord" href="#acorde-gm7" aria-label="Ver acorde GM7">GM7</a><span class="lyric">tchuraru</span></span>
+<span class="unit"><a class="chord" href="#acorde-gm6" aria-label="Ver acorde Gm6">Gm6</a><span class="lyric empty"></span></span>
+<span class="unit"><a class="chord" href="#acorde-bm7" aria-label="Ver acorde Bm7">Bm7</a><span class="lyric empty"></span></span>
+<span class="unit"><a class="chord" href="#acorde-d79" aria-label="Ver acorde D7(9)">D7(9)</a><span class="lyric">raiaaa</span></span>
+</div>
+<div class="song-line">
+<span class="unit"><a class="chord" href="#acorde-gm7" aria-label="Ver acorde GM7">GM7</a><span class="lyric">Tchuraru,</span></span>
+<span class="unit"><a class="chord" href="#acorde-gm6" aria-label="Ver acorde Gm6">Gm6</a><span class="lyric empty"></span></span>
+<span class="unit"><a class="chord" href="#acorde-bm7" aria-label="Ver acorde Bm7">Bm7</a><span class="lyric">tchuraru</span></span>
+<span class="unit"><a class="chord" href="#acorde-d79" aria-label="Ver acorde D7(9)">D7(9)</a><span class="lyric">raioruna</span></span>
+</div>
+<div class="song-line">
+<span class="unit"><a class="chord" href="#acorde-gm7" aria-label="Ver acorde GM7">GM7</a><span class="lyric">tchuraru</span></span>
+<span class="unit"><a class="chord" href="#acorde-gm6" aria-label="Ver acorde Gm6">Gm6</a><span class="lyric empty"></span></span>
+<span class="unit"><a class="chord" href="#acorde-bm7" aria-label="Ver acorde Bm7">Bm7</a><span class="lyric empty"></span></span>
+<span class="unit"><a class="chord" href="#acorde-d79" aria-label="Ver acorde D7(9)">D7(9)</a><span class="lyric">raiaaa</span></span>
+</div>
+</section>
+<section class="part" aria-label="Verso"><h2>Verso</h2>
+<div class="song-line">
+<span class="unit"><a class="chord" href="#acorde-gm7" aria-label="Ver acorde GM7">GM7</a><span class="lyric">Tem quem sim</span></span>
+<span class="unit"><a class="chord" href="#acorde-gm6" aria-label="Ver acorde Gm6">Gm6</a><span class="lyric empty"></span></span>
+<span class="unit"><a class="chord" href="#acorde-bm7" aria-label="Ver acorde Bm7">Bm7</a><span class="lyric">Tem quem</span></span>
+<span class="unit"><a class="chord" href="#acorde-d79" aria-label="Ver acorde D7(9)">D7(9)</a><span class="lyric">não</span></span>
+</div>
+<div class="song-line">
+<span class="unit"><a class="chord" href="#acorde-gm7" aria-label="Ver acorde GM7">GM7</a><span class="lyric">Quero encontrar</span></span>
+<span class="unit"><a class="chord" href="#acorde-gm6" aria-label="Ver acorde Gm6">Gm6</a><span class="lyric empty"></span></span>
+<span class="unit"><a class="chord" href="#acorde-bm7" aria-label="Ver acorde Bm7">Bm7</a><span class="lyric">a solução</span></span>
+<span class="unit"><a class="chord" href="#acorde-d79" aria-label="Ver acorde D7(9)">D7(9)</a><span class="lyric empty"></span></span>
+</div>
+<div class="song-line">
+<span class="unit"><a class="chord" href="#acorde-gm7" aria-label="Ver acorde GM7">GM7</a><span class="lyric">Tem quem sai</span></span>
+<span class="unit"><a class="chord" href="#acorde-gm6" aria-label="Ver acorde Gm6">Gm6</a><span class="lyric empty"></span></span>
+<span class="unit"><a class="chord" href="#acorde-bm7" aria-label="Ver acorde Bm7">Bm7</a><span class="lyric">Tem quem não</span></span>
+<span class="unit"><a class="chord" href="#acorde-d79" aria-label="Ver acorde D7(9)">D7(9)</a><span class="lyric">tem</span></span>
+</div>
+<div class="song-line">
+<span class="unit"><a class="chord" href="#acorde-gm7" aria-label="Ver acorde GM7">GM7</a><span class="lyric">Tem mais</span></span>
+<span class="unit"><a class="chord" href="#acorde-gm6" aria-label="Ver acorde Gm6">Gm6</a><span class="lyric">ainda não</span></span>
+<span class="unit"><a class="chord" href="#acorde-bm7" aria-label="Ver acorde Bm7">Bm7</a><span class="lyric">passou</span></span>
+</div>
+</section>
+<section class="part" aria-label="Estribillo"><h2>Estribillo</h2>
+<div class="song-line">
+<span class="unit"><a class="chord" href="#acorde-d79" aria-label="Ver acorde D7(9)">D7(9)</a><span class="lyric">O amor tem no</span></span>
+<span class="unit"><a class="chord" href="#acorde-gm7" aria-label="Ver acorde GM7">GM7</a><span class="lyric">sofrer</span></span>
+</div>
+<div class="song-line">
+<span class="unit"><a class="chord" href="#acorde-gm6" aria-label="Ver acorde Gm6">Gm6</a><span class="lyric">Um bom motivo para</span></span>
+<span class="unit"><a class="chord" href="#acorde-bm7" aria-label="Ver acorde Bm7">Bm7</a><span class="lyric">cantar</span></span>
+</div>
+<div class="song-line">
+<span class="unit"><a class="chord" href="#acorde-d79" aria-label="Ver acorde D7(9)">D7(9)</a><span class="lyric">Cada um</span></span>
+<span class="unit"><a class="chord" href="#acorde-gm7" aria-label="Ver acorde GM7">GM7</a><span class="lyric">tem seu porque</span></span>
+<span class="unit"><a class="chord" href="#acorde-gm6" aria-label="Ver acorde Gm6">Gm6</a><span class="lyric">Tem mais um pouco pra</span></span>
+<span class="unit"><a class="chord" href="#acorde-bm7" aria-label="Ver acorde Bm7">Bm7</a><span class="lyric">contar</span></span>
+</div>
+<div class="song-line">
+<span class="unit"><a class="chord" href="#acorde-d79" aria-label="Ver acorde D7(9)">D7(9)</a><span class="lyric">O amor tem no</span></span>
+<span class="unit"><a class="chord" href="#acorde-gm7" aria-label="Ver acorde GM7">GM7</a><span class="lyric">sofrer</span></span>
+</div>
+<div class="song-line">
+<span class="unit"><a class="chord" href="#acorde-gm6" aria-label="Ver acorde Gm6">Gm6</a><span class="lyric">(Um) bom motivo para</span></span>
+<span class="unit"><a class="chord" href="#acorde-bm7" aria-label="Ver acorde Bm7">Bm7</a><span class="lyric">cantar</span></span>
+</div>
+<div class="song-line">
+<span class="unit"><a class="chord" href="#acorde-d79" aria-label="Ver acorde D7(9)">D7(9)</a><span class="lyric">Cada um</span></span>
+<span class="unit"><a class="chord" href="#acorde-gm7" aria-label="Ver acorde GM7">GM7</a><span class="lyric">tem seu porque</span></span>
+<span class="unit"><a class="chord" href="#acorde-gm6" aria-label="Ver acorde Gm6">Gm6</a><span class="lyric">Tem mais um pouco pra</span></span>
+<span class="unit"><a class="chord" href="#acorde-bm7" aria-label="Ver acorde Bm7">Bm7</a><span class="lyric">contar</span></span>
+</div>
+</section>
+<section class="part" aria-label="Mariana"><h2>Mariana</h2>
+<div class="song-line">
+<span class="unit"><a class="chord" href="#acorde-f79" aria-label="Ver acorde F7(9)">F7(9)</a><span class="lyric">Mari-</span></span>
+<span class="unit"><a class="chord" href="#acorde-e79" aria-label="Ver acorde E7(9)">E7(9)</a><span class="lyric">ana</span></span>
+<span class="unit"><a class="chord" href="#acorde-em79" aria-label="Ver acorde Em7(9)">Em7(9)</a><span class="lyric">vai</span></span>
+<span class="unit"><a class="chord" href="#acorde-fs7s5" aria-label="Ver acorde F#7(#5)">F#7(#5)</a><span class="lyric">Juliana</span></span>
+<span class="unit"><a class="chord" href="#acorde-bm7" aria-label="Ver acorde Bm7">Bm7</a><span class="lyric">vem</span></span>
+</div>
+<div class="song-line">
+<span class="unit"><a class="chord" href="#acorde-d79" aria-label="Ver acorde D7(9)">D7(9)</a><span class="lyric">Pedro se</span></span>
+<span class="unit"><a class="chord" href="#acorde-abm7b5" aria-label="Ver acorde Abm7(b5)">Abm7(b5)</a><span class="lyric">distrai</span></span>
+<span class="unit"><a class="chord" href="#acorde-gm6" aria-label="Ver acorde Gm6">Gm6</a><span class="lyric">Ana sem</span></span>
+<span class="unit"><a class="chord" href="#acorde-bm7" aria-label="Ver acorde Bm7">Bm7</a><span class="lyric">ninguém</span></span>
+</div>
+<div class="song-line">
+<span class="unit"><a class="chord" href="#acorde-f79" aria-label="Ver acorde F7(9)">F7(9)</a><span class="lyric">Io-</span></span>
+<span class="unit"><a class="chord" href="#acorde-e79" aria-label="Ver acorde E7(9)">E7(9)</a><span class="lyric">landa</span></span>
+<span class="unit"><a class="chord" href="#acorde-em79" aria-label="Ver acorde Em7(9)">Em7(9)</a><span class="lyric">faz</span></span>
+<span class="unit"><a class="chord" href="#acorde-fs7s5" aria-label="Ver acorde F#7(#5)">F#7(#5)</a><span class="lyric">Carolina</span></span>
+<span class="unit"><a class="chord" href="#acorde-bm7" aria-label="Ver acorde Bm7">Bm7</a><span class="lyric">tem</span></span>
+</div>
+<div class="song-line">
+<span class="unit"><a class="chord" href="#acorde-d79" aria-label="Ver acorde D7(9)">D7(9)</a><span class="lyric">Luciano</span></span>
+<span class="unit"><a class="chord" href="#acorde-abm7b5" aria-label="Ver acorde Abm7(b5)">Abm7(b5)</a><span class="lyric">mais</span></span>
+<span class="unit"><a class="chord" href="#acorde-gm6" aria-label="Ver acorde Gm6">Gm6</a><span class="lyric">Vera não</span></span>
+<span class="unit"><a class="chord" href="#acorde-bm7" aria-label="Ver acorde Bm7">Bm7</a><span class="lyric">convém</span></span>
+</div>
+</section>
+<section class="part" aria-label="Final"><h2>Final</h2>
+<div class="song-line">
+<span class="unit"><a class="chord" href="#acorde-d79" aria-label="Ver acorde D7(9)">D7(9)</a><span class="lyric">Paula não</span></span>
+<span class="unit"><a class="chord" href="#acorde-gm7" aria-label="Ver acorde GM7">GM7</a><span class="lyric">convém</span></span>
+<span class="unit"><a class="chord" href="#acorde-gm6" aria-label="Ver acorde Gm6">Gm6</a><span class="lyric">Tito não</span></span>
+<span class="unit"><a class="chord" href="#acorde-bm7" aria-label="Ver acorde Bm7">Bm7</a><span class="lyric">convém</span></span>
+</div>
+<div class="song-line">
+<span class="unit"><a class="chord" href="#acorde-d79" aria-label="Ver acorde D7(9)">D7(9)</a><span class="lyric">Sonia não</span></span>
+<span class="unit"><a class="chord" href="#acorde-gm7" aria-label="Ver acorde GM7">GM7</a><span class="lyric">convém</span></span>
+<span class="unit"><a class="chord" href="#acorde-gm6" aria-label="Ver acorde Gm6">Gm6</a><span class="lyric">Julio não</span></span>
+<span class="unit"><a class="chord" href="#acorde-bm7" aria-label="Ver acorde Bm7">Bm7</a><span class="lyric">convém</span></span>
+</div>
+</section>
+<section class="part" aria-label="Volver a Mariana"><h2>Volver a Mariana</h2>
+<div class="song-line">
+<span class="unit"><a class="chord" href="#acorde-f79" aria-label="Ver acorde F7(9)">F7(9)</a><span class="lyric">Mari-</span></span>
+<span class="unit"><a class="chord" href="#acorde-e79" aria-label="Ver acorde E7(9)">E7(9)</a><span class="lyric">ana</span></span>
+<span class="unit"><a class="chord" href="#acorde-em79" aria-label="Ver acorde Em7(9)">Em7(9)</a><span class="lyric">vai</span></span>
+<span class="unit"><a class="chord" href="#acorde-fs7s5" aria-label="Ver acorde F#7(#5)">F#7(#5)</a><span class="lyric">Juliana</span></span>
+<span class="unit"><a class="chord" href="#acorde-bm7" aria-label="Ver acorde Bm7">Bm7</a><span class="lyric">vem</span></span>
+</div>
+<div class="song-line">
+<span class="unit"><a class="chord" href="#acorde-d79" aria-label="Ver acorde D7(9)">D7(9)</a><span class="lyric">Pedro se</span></span>
+<span class="unit"><a class="chord" href="#acorde-abm7b5" aria-label="Ver acorde Abm7(b5)">Abm7(b5)</a><span class="lyric">distrai</span></span>
+<span class="unit"><a class="chord" href="#acorde-gm6" aria-label="Ver acorde Gm6">Gm6</a><span class="lyric">Ana sem</span></span>
+<span class="unit"><a class="chord" href="#acorde-bm7" aria-label="Ver acorde Bm7">Bm7</a><span class="lyric">ninguém</span></span>
+</div>
+<div class="song-line">
+<span class="unit"><a class="chord" href="#acorde-f79" aria-label="Ver acorde F7(9)">F7(9)</a><span class="lyric">Io-</span></span>
+<span class="unit"><a class="chord" href="#acorde-e79" aria-label="Ver acorde E7(9)">E7(9)</a><span class="lyric">landa</span></span>
+<span class="unit"><a class="chord" href="#acorde-em79" aria-label="Ver acorde Em7(9)">Em7(9)</a><span class="lyric">faz</span></span>
+<span class="unit"><a class="chord" href="#acorde-fs7s5" aria-label="Ver acorde F#7(#5)">F#7(#5)</a><span class="lyric">Carolina</span></span>
+<span class="unit"><a class="chord" href="#acorde-bm7" aria-label="Ver acorde Bm7">Bm7</a><span class="lyric">tem</span></span>
+</div>
+<div class="song-line">
+<span class="unit"><a class="chord" href="#acorde-d79" aria-label="Ver acorde D7(9)">D7(9)</a><span class="lyric">Luciano</span></span>
+<span class="unit"><a class="chord" href="#acorde-abm7b5" aria-label="Ver acorde Abm7(b5)">Abm7(b5)</a><span class="lyric">mais</span></span>
+<span class="unit"><a class="chord" href="#acorde-gm6" aria-label="Ver acorde Gm6">Gm6</a><span class="lyric">Vera não</span></span>
+<span class="unit"><a class="chord" href="#acorde-bm7" aria-label="Ver acorde Bm7">Bm7</a><span class="lyric">convém</span></span>
+</div>
+</section>
+<section class="part" aria-label="Final"><h2>Final</h2>
+<div class="song-line">
+<span class="unit"><a class="chord" href="#acorde-d79" aria-label="Ver acorde D7(9)">D7(9)</a><span class="lyric">Paula não</span></span>
+<span class="unit"><a class="chord" href="#acorde-gm7" aria-label="Ver acorde GM7">GM7</a><span class="lyric">convém</span></span>
+<span class="unit"><a class="chord" href="#acorde-gm6" aria-label="Ver acorde Gm6">Gm6</a><span class="lyric">Tito não</span></span>
+<span class="unit"><a class="chord" href="#acorde-bm7" aria-label="Ver acorde Bm7">Bm7</a><span class="lyric">convém</span></span>
+</div>
+<div class="song-line">
+<span class="unit"><a class="chord" href="#acorde-d79" aria-label="Ver acorde D7(9)">D7(9)</a><span class="lyric">Sonia não</span></span>
+<span class="unit"><a class="chord" href="#acorde-gm7" aria-label="Ver acorde GM7">GM7</a><span class="lyric">convém</span></span>
+<span class="unit"><a class="chord" href="#acorde-gm6" aria-label="Ver acorde Gm6">Gm6</a><span class="lyric">Julio não</span></span>
+<span class="unit"><a class="chord" href="#acorde-bm7" aria-label="Ver acorde Bm7">Bm7</a><span class="lyric">convém</span></span>
+</div>
+</section>
+</main>
+<section class="chord-sheet" id="acorde-gm7" aria-label="Diagrama de GM7">
+<a class="sheet-backdrop" href="#cancion" aria-label="Cerrar acorde"></a>
+<div class="sheet-panel" role="dialog" aria-modal="true">
+<div class="sheet-head"><div><h3>GM7</h3><div class="shape">3x443x</div></div><a class="close" href="#cancion" aria-label="Cerrar">×</a></div>
+<svg viewBox="0 0 275 295" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Posiciones de cuerdas y trastes para GM7"><line x1="48" y1="66" x2="218" y2="66" stroke="#3b4c43" stroke-width="4" /><line x1="48" y1="101" x2="218" y2="101" stroke="#b0b9b2" stroke-width="1.8" /><line x1="48" y1="136" x2="218" y2="136" stroke="#b0b9b2" stroke-width="1.8" /><line x1="48" y1="171" x2="218" y2="171" stroke="#b0b9b2" stroke-width="1.8" /><line x1="48" y1="206" x2="218" y2="206" stroke="#b0b9b2" stroke-width="1.8" /><line x1="48" y1="241" x2="218" y2="241" stroke="#b0b9b2" stroke-width="1.8" /><line x1="48" y1="66" x2="48" y2="241" stroke="#85948a" stroke-width="2.5" /><line x1="82" y1="66" x2="82" y2="241" stroke="#85948a" stroke-width="1.8" /><line x1="116" y1="66" x2="116" y2="241" stroke="#85948a" stroke-width="1.8" /><line x1="150" y1="66" x2="150" y2="241" stroke="#85948a" stroke-width="1.8" /><line x1="184" y1="66" x2="184" y2="241" stroke="#85948a" stroke-width="1.8" /><line x1="218" y1="66" x2="218" y2="241" stroke="#85948a" stroke-width="1.8" /><text x="27" y="87.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#808a82">1</text><text x="27" y="122.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#808a82">2</text><text x="27" y="157.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#808a82">3</text><text x="27" y="192.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#808a82">4</text><text x="27" y="227.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#808a82">5</text><circle cx="48" cy="153.5" r="13.5" fill="#247457" /><text x="82" y="49" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#929b94">×</text><circle cx="116" cy="188.5" r="13.5" fill="#247457" /><circle cx="150" cy="188.5" r="13.5" fill="#247457" /><circle cx="184" cy="153.5" r="13.5" fill="#247457" /><text x="218" y="49" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#929b94">×</text><text x="48" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">E</text><text x="82" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">A</text><text x="116" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">D</text><text x="150" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">G</text><text x="184" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">B</text><text x="218" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">e</text></svg>
+<p class="note">
+<strong>●</strong> pulsar · <strong>×</strong> no tocar · <strong>○</strong> al aire<br>Cuerdas de izquierda (grave) a derecha (aguda).</p>
+</div></section>
+<section class="chord-sheet" id="acorde-gm6" aria-label="Diagrama de Gm6">
+<a class="sheet-backdrop" href="#cancion" aria-label="Cerrar acorde"></a>
+<div class="sheet-panel" role="dialog" aria-modal="true">
+<div class="sheet-head"><div><h3>Gm6</h3><div class="shape">3x233x</div></div><a class="close" href="#cancion" aria-label="Cerrar">×</a></div>
+<svg viewBox="0 0 275 295" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Posiciones de cuerdas y trastes para Gm6"><line x1="48" y1="66" x2="218" y2="66" stroke="#3b4c43" stroke-width="4" /><line x1="48" y1="101" x2="218" y2="101" stroke="#b0b9b2" stroke-width="1.8" /><line x1="48" y1="136" x2="218" y2="136" stroke="#b0b9b2" stroke-width="1.8" /><line x1="48" y1="171" x2="218" y2="171" stroke="#b0b9b2" stroke-width="1.8" /><line x1="48" y1="206" x2="218" y2="206" stroke="#b0b9b2" stroke-width="1.8" /><line x1="48" y1="241" x2="218" y2="241" stroke="#b0b9b2" stroke-width="1.8" /><line x1="48" y1="66" x2="48" y2="241" stroke="#85948a" stroke-width="2.5" /><line x1="82" y1="66" x2="82" y2="241" stroke="#85948a" stroke-width="1.8" /><line x1="116" y1="66" x2="116" y2="241" stroke="#85948a" stroke-width="1.8" /><line x1="150" y1="66" x2="150" y2="241" stroke="#85948a" stroke-width="1.8" /><line x1="184" y1="66" x2="184" y2="241" stroke="#85948a" stroke-width="1.8" /><line x1="218" y1="66" x2="218" y2="241" stroke="#85948a" stroke-width="1.8" /><text x="27" y="87.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#808a82">1</text><text x="27" y="122.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#808a82">2</text><text x="27" y="157.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#808a82">3</text><text x="27" y="192.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#808a82">4</text><text x="27" y="227.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#808a82">5</text><circle cx="48" cy="153.5" r="13.5" fill="#247457" /><text x="82" y="49" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#929b94">×</text><circle cx="116" cy="118.5" r="13.5" fill="#247457" /><circle cx="150" cy="153.5" r="13.5" fill="#247457" /><circle cx="184" cy="153.5" r="13.5" fill="#247457" /><text x="218" y="49" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#929b94">×</text><text x="48" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">E</text><text x="82" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">A</text><text x="116" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">D</text><text x="150" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">G</text><text x="184" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">B</text><text x="218" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">e</text></svg>
+<p class="note">
+<strong>●</strong> pulsar · <strong>×</strong> no tocar · <strong>○</strong> al aire<br>Cuerdas de izquierda (grave) a derecha (aguda).</p>
+</div></section>
+<section class="chord-sheet" id="acorde-bm7" aria-label="Diagrama de Bm7">
+<a class="sheet-backdrop" href="#cancion" aria-label="Cerrar acorde"></a>
+<div class="sheet-panel" role="dialog" aria-modal="true">
+<div class="sheet-head"><div><h3>Bm7</h3><div class="shape">x2x232</div></div><a class="close" href="#cancion" aria-label="Cerrar">×</a></div>
+<svg viewBox="0 0 275 295" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Posiciones de cuerdas y trastes para Bm7"><line x1="48" y1="66" x2="218" y2="66" stroke="#3b4c43" stroke-width="4" /><line x1="48" y1="101" x2="218" y2="101" stroke="#b0b9b2" stroke-width="1.8" /><line x1="48" y1="136" x2="218" y2="136" stroke="#b0b9b2" stroke-width="1.8" /><line x1="48" y1="171" x2="218" y2="171" stroke="#b0b9b2" stroke-width="1.8" /><line x1="48" y1="206" x2="218" y2="206" stroke="#b0b9b2" stroke-width="1.8" /><line x1="48" y1="241" x2="218" y2="241" stroke="#b0b9b2" stroke-width="1.8" /><line x1="48" y1="66" x2="48" y2="241" stroke="#85948a" stroke-width="2.5" /><line x1="82" y1="66" x2="82" y2="241" stroke="#85948a" stroke-width="1.8" /><line x1="116" y1="66" x2="116" y2="241" stroke="#85948a" stroke-width="1.8" /><line x1="150" y1="66" x2="150" y2="241" stroke="#85948a" stroke-width="1.8" /><line x1="184" y1="66" x2="184" y2="241" stroke="#85948a" stroke-width="1.8" /><line x1="218" y1="66" x2="218" y2="241" stroke="#85948a" stroke-width="1.8" /><text x="27" y="87.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#808a82">1</text><text x="27" y="122.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#808a82">2</text><text x="27" y="157.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#808a82">3</text><text x="27" y="192.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#808a82">4</text><text x="27" y="227.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#808a82">5</text><text x="48" y="49" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#929b94">×</text><circle cx="82" cy="118.5" r="13.5" fill="#247457" /><text x="116" y="49" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#929b94">×</text><circle cx="150" cy="118.5" r="13.5" fill="#247457" /><circle cx="184" cy="153.5" r="13.5" fill="#247457" /><circle cx="218" cy="118.5" r="13.5" fill="#247457" /><text x="48" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">E</text><text x="82" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">A</text><text x="116" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">D</text><text x="150" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">G</text><text x="184" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">B</text><text x="218" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">e</text></svg>
+<p class="note">
+<strong>●</strong> pulsar · <strong>×</strong> no tocar · <strong>○</strong> al aire<br>Cuerdas de izquierda (grave) a derecha (aguda).</p>
+</div></section>
+<section class="chord-sheet" id="acorde-d79" aria-label="Diagrama de D7(9)">
+<a class="sheet-backdrop" href="#cancion" aria-label="Cerrar acorde"></a>
+<div class="sheet-panel" role="dialog" aria-modal="true">
+<div class="sheet-head"><div><h3>D7(9)</h3><div class="shape">5x455x</div></div><a class="close" href="#cancion" aria-label="Cerrar">×</a></div>
+<svg viewBox="0 0 275 295" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Posiciones de cuerdas y trastes para D7(9)"><line x1="48" y1="66" x2="218" y2="66" stroke="#3b4c43" stroke-width="4" /><line x1="48" y1="101" x2="218" y2="101" stroke="#b0b9b2" stroke-width="1.8" /><line x1="48" y1="136" x2="218" y2="136" stroke="#b0b9b2" stroke-width="1.8" /><line x1="48" y1="171" x2="218" y2="171" stroke="#b0b9b2" stroke-width="1.8" /><line x1="48" y1="206" x2="218" y2="206" stroke="#b0b9b2" stroke-width="1.8" /><line x1="48" y1="241" x2="218" y2="241" stroke="#b0b9b2" stroke-width="1.8" /><line x1="48" y1="66" x2="48" y2="241" stroke="#85948a" stroke-width="2.5" /><line x1="82" y1="66" x2="82" y2="241" stroke="#85948a" stroke-width="1.8" /><line x1="116" y1="66" x2="116" y2="241" stroke="#85948a" stroke-width="1.8" /><line x1="150" y1="66" x2="150" y2="241" stroke="#85948a" stroke-width="1.8" /><line x1="184" y1="66" x2="184" y2="241" stroke="#85948a" stroke-width="1.8" /><line x1="218" y1="66" x2="218" y2="241" stroke="#85948a" stroke-width="1.8" /><text x="27" y="87.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#808a82">1</text><text x="27" y="122.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#808a82">2</text><text x="27" y="157.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#808a82">3</text><text x="27" y="192.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#808a82">4</text><text x="27" y="227.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#808a82">5</text><circle cx="48" cy="223.5" r="13.5" fill="#247457" /><text x="82" y="49" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#929b94">×</text><circle cx="116" cy="188.5" r="13.5" fill="#247457" /><circle cx="150" cy="223.5" r="13.5" fill="#247457" /><circle cx="184" cy="223.5" r="13.5" fill="#247457" /><text x="218" y="49" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#929b94">×</text><text x="48" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">E</text><text x="82" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">A</text><text x="116" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">D</text><text x="150" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">G</text><text x="184" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">B</text><text x="218" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">e</text></svg>
+<p class="note">
+<strong>●</strong> pulsar · <strong>×</strong> no tocar · <strong>○</strong> al aire<br>Cuerdas de izquierda (grave) a derecha (aguda).</p>
+</div></section>
+<section class="chord-sheet" id="acorde-f79" aria-label="Diagrama de F7(9)">
+<a class="sheet-backdrop" href="#cancion" aria-label="Cerrar acorde"></a>
+<div class="sheet-panel" role="dialog" aria-modal="true">
+<div class="sheet-head"><div><h3>F7(9)</h3><div class="shape">x3x243</div></div><a class="close" href="#cancion" aria-label="Cerrar">×</a></div>
+<svg viewBox="0 0 275 295" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Posiciones de cuerdas y trastes para F7(9)"><line x1="48" y1="66" x2="218" y2="66" stroke="#3b4c43" stroke-width="4" /><line x1="48" y1="101" x2="218" y2="101" stroke="#b0b9b2" stroke-width="1.8" /><line x1="48" y1="136" x2="218" y2="136" stroke="#b0b9b2" stroke-width="1.8" /><line x1="48" y1="171" x2="218" y2="171" stroke="#b0b9b2" stroke-width="1.8" /><line x1="48" y1="206" x2="218" y2="206" stroke="#b0b9b2" stroke-width="1.8" /><line x1="48" y1="241" x2="218" y2="241" stroke="#b0b9b2" stroke-width="1.8" /><line x1="48" y1="66" x2="48" y2="241" stroke="#85948a" stroke-width="2.5" /><line x1="82" y1="66" x2="82" y2="241" stroke="#85948a" stroke-width="1.8" /><line x1="116" y1="66" x2="116" y2="241" stroke="#85948a" stroke-width="1.8" /><line x1="150" y1="66" x2="150" y2="241" stroke="#85948a" stroke-width="1.8" /><line x1="184" y1="66" x2="184" y2="241" stroke="#85948a" stroke-width="1.8" /><line x1="218" y1="66" x2="218" y2="241" stroke="#85948a" stroke-width="1.8" /><text x="27" y="87.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#808a82">1</text><text x="27" y="122.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#808a82">2</text><text x="27" y="157.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#808a82">3</text><text x="27" y="192.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#808a82">4</text><text x="27" y="227.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#808a82">5</text><text x="48" y="49" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#929b94">×</text><circle cx="82" cy="153.5" r="13.5" fill="#247457" /><text x="116" y="49" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#929b94">×</text><circle cx="150" cy="118.5" r="13.5" fill="#247457" /><circle cx="184" cy="188.5" r="13.5" fill="#247457" /><circle cx="218" cy="153.5" r="13.5" fill="#247457" /><text x="48" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">E</text><text x="82" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">A</text><text x="116" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">D</text><text x="150" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">G</text><text x="184" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">B</text><text x="218" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">e</text></svg>
+<p class="note">
+<strong>●</strong> pulsar · <strong>×</strong> no tocar · <strong>○</strong> al aire<br>Cuerdas de izquierda (grave) a derecha (aguda).</p>
+</div></section>
+<section class="chord-sheet" id="acorde-e79" aria-label="Diagrama de E7(9)">
+<a class="sheet-backdrop" href="#cancion" aria-label="Cerrar acorde"></a>
+<div class="sheet-panel" role="dialog" aria-modal="true">
+<div class="sheet-head"><div><h3>E7(9)</h3><div class="shape">x2x132</div></div><a class="close" href="#cancion" aria-label="Cerrar">×</a></div>
+<svg viewBox="0 0 275 295" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Posiciones de cuerdas y trastes para E7(9)"><line x1="48" y1="66" x2="218" y2="66" stroke="#3b4c43" stroke-width="4" /><line x1="48" y1="101" x2="218" y2="101" stroke="#b0b9b2" stroke-width="1.8" /><line x1="48" y1="136" x2="218" y2="136" stroke="#b0b9b2" stroke-width="1.8" /><line x1="48" y1="171" x2="218" y2="171" stroke="#b0b9b2" stroke-width="1.8" /><line x1="48" y1="206" x2="218" y2="206" stroke="#b0b9b2" stroke-width="1.8" /><line x1="48" y1="241" x2="218" y2="241" stroke="#b0b9b2" stroke-width="1.8" /><line x1="48" y1="66" x2="48" y2="241" stroke="#85948a" stroke-width="2.5" /><line x1="82" y1="66" x2="82" y2="241" stroke="#85948a" stroke-width="1.8" /><line x1="116" y1="66" x2="116" y2="241" stroke="#85948a" stroke-width="1.8" /><line x1="150" y1="66" x2="150" y2="241" stroke="#85948a" stroke-width="1.8" /><line x1="184" y1="66" x2="184" y2="241" stroke="#85948a" stroke-width="1.8" /><line x1="218" y1="66" x2="218" y2="241" stroke="#85948a" stroke-width="1.8" /><text x="27" y="87.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#808a82">1</text><text x="27" y="122.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#808a82">2</text><text x="27" y="157.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#808a82">3</text><text x="27" y="192.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#808a82">4</text><text x="27" y="227.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#808a82">5</text><text x="48" y="49" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#929b94">×</text><circle cx="82" cy="118.5" r="13.5" fill="#247457" /><text x="116" y="49" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#929b94">×</text><circle cx="150" cy="83.5" r="13.5" fill="#247457" /><circle cx="184" cy="153.5" r="13.5" fill="#247457" /><circle cx="218" cy="118.5" r="13.5" fill="#247457" /><text x="48" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">E</text><text x="82" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">A</text><text x="116" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">D</text><text x="150" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">G</text><text x="184" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">B</text><text x="218" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">e</text></svg>
+<p class="note">
+<strong>●</strong> pulsar · <strong>×</strong> no tocar · <strong>○</strong> al aire<br>Cuerdas de izquierda (grave) a derecha (aguda).</p>
+</div></section>
+<section class="chord-sheet" id="acorde-em79" aria-label="Diagrama de Em7(9)">
+<a class="sheet-backdrop" href="#cancion" aria-label="Cerrar acorde"></a>
+<div class="sheet-panel" role="dialog" aria-modal="true">
+<div class="sheet-head"><div><h3>Em7(9)</h3><div class="shape">020032</div></div><a class="close" href="#cancion" aria-label="Cerrar">×</a></div>
+<svg viewBox="0 0 275 295" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Posiciones de cuerdas y trastes para Em7(9)"><line x1="48" y1="66" x2="218" y2="66" stroke="#3b4c43" stroke-width="4" /><line x1="48" y1="101" x2="218" y2="101" stroke="#b0b9b2" stroke-width="1.8" /><line x1="48" y1="136" x2="218" y2="136" stroke="#b0b9b2" stroke-width="1.8" /><line x1="48" y1="171" x2="218" y2="171" stroke="#b0b9b2" stroke-width="1.8" /><line x1="48" y1="206" x2="218" y2="206" stroke="#b0b9b2" stroke-width="1.8" /><line x1="48" y1="241" x2="218" y2="241" stroke="#b0b9b2" stroke-width="1.8" /><line x1="48" y1="66" x2="48" y2="241" stroke="#85948a" stroke-width="2.5" /><line x1="82" y1="66" x2="82" y2="241" stroke="#85948a" stroke-width="1.8" /><line x1="116" y1="66" x2="116" y2="241" stroke="#85948a" stroke-width="1.8" /><line x1="150" y1="66" x2="150" y2="241" stroke="#85948a" stroke-width="1.8" /><line x1="184" y1="66" x2="184" y2="241" stroke="#85948a" stroke-width="1.8" /><line x1="218" y1="66" x2="218" y2="241" stroke="#85948a" stroke-width="1.8" /><text x="27" y="87.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#808a82">1</text><text x="27" y="122.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#808a82">2</text><text x="27" y="157.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#808a82">3</text><text x="27" y="192.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#808a82">4</text><text x="27" y="227.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#808a82">5</text><circle cx="48" cy="39" r="8" stroke="#247457" stroke-width="2.5" fill="white" /><circle cx="82" cy="118.5" r="13.5" fill="#247457" /><circle cx="116" cy="39" r="8" stroke="#247457" stroke-width="2.5" fill="white" /><circle cx="150" cy="39" r="8" stroke="#247457" stroke-width="2.5" fill="white" /><circle cx="184" cy="153.5" r="13.5" fill="#247457" /><circle cx="218" cy="118.5" r="13.5" fill="#247457" /><text x="48" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">E</text><text x="82" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">A</text><text x="116" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">D</text><text x="150" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">G</text><text x="184" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">B</text><text x="218" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">e</text></svg>
+<p class="note">Digitación sugerida (no aparecía en la lista original).<br>
+<strong>●</strong> pulsar · <strong>×</strong> no tocar · <strong>○</strong> al aire<br>Cuerdas de izquierda (grave) a derecha (aguda).</p>
+</div></section>
+<section class="chord-sheet" id="acorde-fs7s5" aria-label="Diagrama de F#7(#5)">
+<a class="sheet-backdrop" href="#cancion" aria-label="Cerrar acorde"></a>
+<div class="sheet-panel" role="dialog" aria-modal="true">
+<div class="sheet-head"><div><h3>F#7(#5)</h3><div class="shape">2x233x</div></div><a class="close" href="#cancion" aria-label="Cerrar">×</a></div>
+<svg viewBox="0 0 275 295" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Posiciones de cuerdas y trastes para F#7(#5)"><line x1="48" y1="66" x2="218" y2="66" stroke="#3b4c43" stroke-width="4" /><line x1="48" y1="101" x2="218" y2="101" stroke="#b0b9b2" stroke-width="1.8" /><line x1="48" y1="136" x2="218" y2="136" stroke="#b0b9b2" stroke-width="1.8" /><line x1="48" y1="171" x2="218" y2="171" stroke="#b0b9b2" stroke-width="1.8" /><line x1="48" y1="206" x2="218" y2="206" stroke="#b0b9b2" stroke-width="1.8" /><line x1="48" y1="241" x2="218" y2="241" stroke="#b0b9b2" stroke-width="1.8" /><line x1="48" y1="66" x2="48" y2="241" stroke="#85948a" stroke-width="2.5" /><line x1="82" y1="66" x2="82" y2="241" stroke="#85948a" stroke-width="1.8" /><line x1="116" y1="66" x2="116" y2="241" stroke="#85948a" stroke-width="1.8" /><line x1="150" y1="66" x2="150" y2="241" stroke="#85948a" stroke-width="1.8" /><line x1="184" y1="66" x2="184" y2="241" stroke="#85948a" stroke-width="1.8" /><line x1="218" y1="66" x2="218" y2="241" stroke="#85948a" stroke-width="1.8" /><text x="27" y="87.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#808a82">1</text><text x="27" y="122.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#808a82">2</text><text x="27" y="157.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#808a82">3</text><text x="27" y="192.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#808a82">4</text><text x="27" y="227.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#808a82">5</text><circle cx="48" cy="118.5" r="13.5" fill="#247457" /><text x="82" y="49" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#929b94">×</text><circle cx="116" cy="118.5" r="13.5" fill="#247457" /><circle cx="150" cy="153.5" r="13.5" fill="#247457" /><circle cx="184" cy="153.5" r="13.5" fill="#247457" /><text x="218" y="49" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#929b94">×</text><text x="48" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">E</text><text x="82" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">A</text><text x="116" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">D</text><text x="150" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">G</text><text x="184" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">B</text><text x="218" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">e</text></svg>
+<p class="note">
+<strong>●</strong> pulsar · <strong>×</strong> no tocar · <strong>○</strong> al aire<br>Cuerdas de izquierda (grave) a derecha (aguda).</p>
+</div></section>
+<section class="chord-sheet" id="acorde-abm7b5" aria-label="Diagrama de Abm7(b5)">
+<a class="sheet-backdrop" href="#cancion" aria-label="Cerrar acorde"></a>
+<div class="sheet-panel" role="dialog" aria-modal="true">
+<div class="sheet-head"><div><h3>Abm7(b5)</h3><div class="shape">4x443x</div></div><a class="close" href="#cancion" aria-label="Cerrar">×</a></div>
+<svg viewBox="0 0 275 295" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Posiciones de cuerdas y trastes para Abm7(b5)"><line x1="48" y1="66" x2="218" y2="66" stroke="#3b4c43" stroke-width="4" /><line x1="48" y1="101" x2="218" y2="101" stroke="#b0b9b2" stroke-width="1.8" /><line x1="48" y1="136" x2="218" y2="136" stroke="#b0b9b2" stroke-width="1.8" /><line x1="48" y1="171" x2="218" y2="171" stroke="#b0b9b2" stroke-width="1.8" /><line x1="48" y1="206" x2="218" y2="206" stroke="#b0b9b2" stroke-width="1.8" /><line x1="48" y1="241" x2="218" y2="241" stroke="#b0b9b2" stroke-width="1.8" /><line x1="48" y1="66" x2="48" y2="241" stroke="#85948a" stroke-width="2.5" /><line x1="82" y1="66" x2="82" y2="241" stroke="#85948a" stroke-width="1.8" /><line x1="116" y1="66" x2="116" y2="241" stroke="#85948a" stroke-width="1.8" /><line x1="150" y1="66" x2="150" y2="241" stroke="#85948a" stroke-width="1.8" /><line x1="184" y1="66" x2="184" y2="241" stroke="#85948a" stroke-width="1.8" /><line x1="218" y1="66" x2="218" y2="241" stroke="#85948a" stroke-width="1.8" /><text x="27" y="87.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#808a82">1</text><text x="27" y="122.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#808a82">2</text><text x="27" y="157.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#808a82">3</text><text x="27" y="192.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#808a82">4</text><text x="27" y="227.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#808a82">5</text><circle cx="48" cy="188.5" r="13.5" fill="#247457" /><text x="82" y="49" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#929b94">×</text><circle cx="116" cy="188.5" r="13.5" fill="#247457" /><circle cx="150" cy="188.5" r="13.5" fill="#247457" /><circle cx="184" cy="153.5" r="13.5" fill="#247457" /><text x="218" y="49" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#929b94">×</text><text x="48" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">E</text><text x="82" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">A</text><text x="116" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">D</text><text x="150" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">G</text><text x="184" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">B</text><text x="218" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5a675d">e</text></svg>
+<p class="note">
+<strong>●</strong> pulsar · <strong>×</strong> no tocar · <strong>○</strong> al aire<br>Cuerdas de izquierda (grave) a derecha (aguda).</p>
+</div></section>
+<script>
+ let origin;
+ document.addEventListener('click',e=>{
+ const a=e.target.closest('a');if(!a)return;
+ if(a.hash.startsWith('#acorde-'))origin=a;
+ if(a.hash==='#cancion'&&origin){e.preventDefault();history.back()}
+ });
+ window.addEventListener('hashchange',()=>{
+ if(location.hash.startsWith('#acorde-'))document.getElementById(location.hash.slice(1))?.querySelector('.close')?.focus({preventScroll:true});
+ else if(origin){origin.focus({preventScroll:true});origin=null}
+ });
+ document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelector('.chord-sheet:target .close')?.click()})
+ </script></body></html>

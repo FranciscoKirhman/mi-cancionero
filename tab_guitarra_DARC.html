@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>Tablatura de guitarra · D.A.R.C.</title>
+<style>
+:root {color-scheme:dark;--bg:#0d1018;--card:#171c29;--ink:#f4f3ed;--sub:#b3b8c5;--line:#30394b;--accent:#e9c57c;--blue:#7cdad2;--tab-size:15px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:radial-gradient(ellipse 75% 22% at 80% 0%,#1b2833 0%,transparent 90%),var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+.header,.main,.footer{width:min(860px,100%);margin:auto;padding-inline:16px}
+.header{padding-top:32px;padding-bottom:10px}
+.topline{display:flex;align-items:center;gap:10px;color:var(--accent);font-weight:750;letter-spacing:.16em;font-size:11px;text-transform:uppercase}
+.header h1{font-size:clamp(29px,6vw,44px);letter-spacing:-.035em;line-height:1.08;margin:12px 0 10px}
+.header p{color:var(--sub);margin:0 0 20px;max-width:650px}
+.meta{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.meta span{background:#202736;border:1px solid #344156;color:#ced6e1;border-radius:100px;padding:5px 10px;font-size:12px}
+.toolbar{position:sticky;top:0;z-index:20;background:rgba(13,16,24,.94);border-block:1px solid var(--line);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.toolbar-inner{width:min(860px,100%);margin:auto;padding:9px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+nav{display:flex;gap:5px;flex-wrap:wrap}
+nav a{font-size:13px;color:#d9e1ef;text-decoration:none;border:1px solid #394357;border-radius:8px;padding:8px 11px;white-space:nowrap}
+nav a:active,nav a:hover{background:#283144}
+.controls{display:flex;align-items:center;gap:8px}
+.controls span{font-size:12px;color:var(--sub);white-space:nowrap}
+.controls button{font-size:16px;background:#252d3c;color:#fff;border:1px solid #404e61;border-radius:9px;min-width:36px;min-height:36px;cursor:pointer;font-weight:700}
+.controls button:active{background:#455573}
+.main{padding-top:15px;padding-bottom:60px}
+.tip{background:#1c2531;border-left:3px solid var(--blue);padding:13px 14px;border-radius:0 10px 10px 0;color:#e1e5ec;font-size:13px;margin:0 0 30px}
+.section{scroll-margin-top:100px;margin-bottom:43px}
+.section-title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:4px}
+.section-title h2{font-size:clamp(22px,5vw,30px);letter-spacing:-.025em;line-height:1.12;margin:4px 0}
+.eyebrow{color:var(--accent);font-size:11px;letter-spacing:.13em;font-weight:800;margin:0}
+.repeat{background:rgba(233,197,124,.12);border:1px solid rgba(233,197,124,.5);color:var(--accent);font-size:12px;font-weight:800;white-space:nowrap;border-radius:100px;padding:6px 10px}
+.section-description{margin:5px 0 19px;color:var(--sub);font-size:14px}
+.passage{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 12px 14px;margin-bottom:14px;box-shadow:0 8px 22px rgba(0,0,0,.12)}
+.passage-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0 2px 11px}
+.passage-heading h3{font-size:14px;margin:0;font-weight:700}
+.passage-heading span{font-size:11px;color:var(--sub)}
+.tab-viewport{width:100%;max-width:100%;overflow-x:auto;overflow-y:hidden;background:#0c1320;border-radius:9px;border:1px solid #253447;padding:9px 7px;-webkit-overflow-scrolling:touch;scrollbar-width:thin;scrollbar-color:#61768e #172233}
+.tab-viewport:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+pre.tab{display:block;width:max-content;min-width:100%;padding:0;margin:0;color:#9caabe;font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono',monospace;font-weight:560;font-size:var(--tab-size);line-height:1.75;letter-spacing:0;white-space:pre;tab-size:4;font-variant-ligatures:none;font-feature-settings:'liga' 0}
+.string{color:var(--blue);font-weight:800}
+.fret{color:var(--ink);font-weight:750}
+.continuation{text-align:center;color:#8e9aaa;font-size:10px;font-weight:800;letter-spacing:.18em;padding:8px 0}
+.footer{padding-bottom:40px;color:#98a5b4;font-size:13px}
+.footer a{color:#b0dee5}
+@media(max-width:450px){.header{padding-top:24px}.toolbar-inner{padding:8px 13px}.main,.header,.footer{padding-inline:12px}.passage{padding:10px 9px 12px}.tab-viewport{padding:8px 5px}nav a{padding:7px 10px}pre.tab{line-height:1.7}}
+@media print{body{background:#fff;color:#111}.toolbar,.tip,.controls{display:none}.header,.main,.footer{max-width:none}.section{break-before:page}.passage{break-inside:avoid;background:#fff;border-color:#ddd;box-shadow:none}.tab-viewport{background:#fff;border:none;overflow:visible}.tab{color:#555!important}.fret{color:#111}.string{color:#146b83}}
+#booknav{display:flex;justify-content:space-between;gap:4px;flex-wrap:wrap;margin:0 auto 14px;max-width:1050px}
+ #booknav a{display:flex;align-items:center;min-height:44px;font:600 15px system-ui;padding:0 10px;border:1px solid currentColor;color:inherit;text-decoration:none;border-radius:10px}
+ #booktop{scroll-margin-top:150px}
+ #booknav{position:sticky;top:env(safe-area-inset-top,0px);background:#faf4e6;color:#463820;z-index:32;padding:4px;border-radius:12px}
+ html body main nav[aria-label="Secciones"],body .toolbar:has(nav){top:calc(52px + env(safe-area-inset-top,0px))}
+ html body [id]:is(section,article,header,h2,div){scroll-margin-top:155px}
+ textarea{font-size:16px!important}
+ @media print{#booknav{display:none}}
+ html{scroll-behavior:auto!important}</style>
+</head>
+<body><div id="booktop"></div><div id="booknav"><a href="./">‹ Mi cancionero</a><a href="#booktop">↑ Inicio de hoja</a></div>
+<header class="header" id="inicio">
+<div class="topline"><span aria-hidden="true">◉</span> GUITARRA · TABLATURA</div>
+<h1>Tab completa</h1>
+<p>Transcripción compartida por D.A.R.C. · Todas las notas, trastes y repeticiones están dispuestas para leer mientras tocas.</p>
+<div class="meta"><span>6 cuerdas</span><span>e · B · G · D · A · E</span><span>3 secciones</span><span>Sin conexión</span></div>
+</header>
+<div class="toolbar"><div class="toolbar-inner">
+<nav aria-label="Ir a la sección"><a href="#primera">1 · Primera</a><a href="#segunda">2 · Segunda</a><a href="#final">3 · Final</a></nav>
+<div class="controls"><span>Tamaño</span><button type="button" id="minus" aria-label="Reducir tamaño de la tablatura">A−</button><button type="button" id="plus" aria-label="Ampliar tamaño de la tablatura">A+</button></div>
+</div></div>
+<main class="main">
+<p class="tip"><strong>Cómo leerla:</strong> el número indica el traste; <strong>0</strong> es cuerda al aire. La primera línea (<strong>e</strong>) es la cuerda más aguda y la última (<strong>E</strong>) la más grave. Si un bloque no cabe, deslízalo hacia la izquierda.</p>
+<section class="section" id="primera" aria-labelledby="title-primera">
+      <div class="section-title"><div><p class="eyebrow">SECCIÓN 1</p><h2 id="title-primera">Primera parte</h2></div><span class="repeat">REPITE × 2</span></div>
+      <p class="section-description">Toca los tres pasajes y repite la sección completa una vez más.</p>
+      <article class="passage"><div class="passage-heading"><h3>Pasaje 1</h3><span>1 de 3</span></div>
+         <div class="tab-viewport" tabindex="0" aria-label="Tablatura del pasaje 1, primera línea. Desliza horizontalmente si hace falta"><pre class="tab"><span class="string">e|</span>-<span class="fret">7</span>--<span class="fret">7</span>--<span class="fret">7</span>--<span class="fret">7</span>--<span class="fret">5</span>--<span class="fret">3</span>--<span class="fret">3</span>--<span class="fret">2</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">3</span>--<span class="fret">7</span>--<span class="fret">12</span>
+<span class="string">B|</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>---
+<span class="string">G|</span>---<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--
+<span class="string">D|</span>---------------------------------------
+<span class="string">A|</span>---------------------------------------
+<span class="string">E|</span>-<span class="fret">0</span>--------<span class="fret">0</span>--------<span class="fret">0</span>--------<span class="fret">0</span>--------<span class="fret">0</span>-</pre></div>
+         <div class="continuation">CONTINÚA</div>
+         <div class="tab-viewport" tabindex="0" aria-label="Continuación del pasaje 1"><pre class="tab"><span class="string">e|</span>--<span class="fret">12</span>--<span class="fret">12</span>--<span class="fret">12</span>----|
+<span class="string">B|</span><span class="fret">0</span>---<span class="fret">0</span>---<span class="fret">0</span>---<span class="fret">0</span>---|
+<span class="string">G|</span>-<span class="fret">0</span>---<span class="fret">0</span>---<span class="fret">0</span>---<span class="fret">0</span>--|
+<span class="string">D|</span>----------------|
+<span class="string">A|</span>----------------|
+<span class="string">E|</span>----------<span class="fret">0</span>-----|</pre></div>
+      </article>
+      <article class="passage"><div class="passage-heading"><h3>Pasaje 2</h3><span>2 de 3</span></div>
+         <div class="tab-viewport" tabindex="0" aria-label="Tablatura del pasaje 2, primera línea. Desliza horizontalmente si hace falta"><pre class="tab"><span class="string">e|</span>-<span class="fret">10</span>--<span class="fret">8</span>---<span class="fret">8</span>--<span class="fret">7</span>--<span class="fret">5</span>--<span class="fret">5</span>--<span class="fret">7</span>--<span class="fret">8</span>--<span class="fret">7</span>--<span class="fret">8</span>--<span class="fret">7</span>--<span class="fret">11</span>-
+<span class="string">B|</span>---<span class="fret">0</span>--<span class="fret">0</span>---<span class="fret">5</span>--<span class="fret">5</span>--<span class="fret">5</span>--<span class="fret">5</span>--<span class="fret">5</span>--<span class="fret">5</span>--<span class="fret">7</span>--<span class="fret">7</span>--<span class="fret">7</span>---<span class="fret">7</span>
+<span class="string">G|</span>----<span class="fret">0</span>--<span class="fret">0</span>---<span class="fret">5</span>--<span class="fret">5</span>--<span class="fret">5</span>--<span class="fret">5</span>--<span class="fret">5</span>--<span class="fret">5</span>--<span class="fret">8</span>--<span class="fret">8</span>--<span class="fret">8</span>---
+<span class="string">D|</span>---------------------------------------
+<span class="string">A|</span>---------<span class="fret">0</span>-----------------------------
+<span class="string">E|</span>-<span class="fret">0</span>----------------<span class="fret">0</span>--------<span class="fret">7</span>--------<span class="fret">7</span>--</pre></div>
+         <div class="continuation">CONTINÚA</div>
+         <div class="tab-viewport" tabindex="0" aria-label="Continuación del pasaje 2"><pre class="tab"><span class="string">e|</span>-<span class="fret">8</span>--<span class="fret">7</span>----|
+<span class="string">B|</span>--<span class="fret">7</span>--<span class="fret">7</span>---|
+<span class="string">G|</span><span class="fret">8</span>--<span class="fret">8</span>--<span class="fret">8</span>--|
+<span class="string">D|</span>---------|
+<span class="string">A|</span>---------|
+<span class="string">E|</span>---------|</pre></div>
+      </article>
+      <article class="passage"><div class="passage-heading"><h3>Pasaje 3</h3><span>3 de 3</span></div>
+         <div class="tab-viewport" tabindex="0" aria-label="Tablatura del pasaje 3, primera línea. Desliza horizontalmente si hace falta"><pre class="tab"><span class="string">e|</span>-<span class="fret">7</span>--<span class="fret">5</span>--<span class="fret">3</span>--<span class="fret">3</span>--<span class="fret">2</span>--<span class="fret">0</span>---<span class="fret">2</span>--<span class="fret">2</span>--<span class="fret">2</span>--<span class="fret">2</span>--<span class="fret">3</span>--<span class="fret">2</span>---
+<span class="string">B|</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>---<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--
+<span class="string">G|</span>---<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>---<span class="fret">2</span>--<span class="fret">2</span>--<span class="fret">2</span>--<span class="fret">2</span>--<span class="fret">2</span>--<span class="fret">2</span>-
+<span class="string">D|</span>-----------------------------<span class="fret">1</span>---------
+<span class="string">A|</span>--------------------<span class="fret">2</span>------------------
+<span class="string">E|</span>-<span class="fret">0</span>--------<span class="fret">0</span>----------------------------</pre></div>
+         <div class="continuation">CONTINÚA</div>
+         <div class="tab-viewport" tabindex="0" aria-label="Continuación del pasaje 3"><pre class="tab"><span class="string">e|</span><span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>---<span class="fret">0</span>-|
+<span class="string">B|</span>-<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>----|
+<span class="string">G|</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>---|
+<span class="string">D|</span><span class="fret">2</span>-----------|
+<span class="string">A|</span>---<span class="fret">2</span>--------|
+<span class="string">E|</span>------<span class="fret">3</span>---<span class="fret">0</span>-|</pre></div>
+      </article>
+    </section>
+<section class="section" id="segunda" aria-labelledby="title-segunda">
+      <div class="section-title"><div><p class="eyebrow">SECCIÓN 2</p><h2 id="title-segunda">Segunda parte</h2></div><span class="repeat">REPITE × 2</span></div>
+      <p class="section-description">Toca los tres pasajes y repite la sección completa una vez más.</p>
+      <article class="passage"><div class="passage-heading"><h3>Pasaje 1</h3><span>1 de 3</span></div>
+         <div class="tab-viewport" tabindex="0" aria-label="Tablatura del pasaje 1, primera línea. Desliza horizontalmente si hace falta"><pre class="tab"><span class="string">e|</span>-<span class="fret">4</span>--<span class="fret">4</span>--<span class="fret">4</span>--<span class="fret">4</span>--<span class="fret">2</span>--<span class="fret">0</span>----------------------
+<span class="string">B|</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">5</span>--<span class="fret">4</span>--<span class="fret">4</span>--<span class="fret">4</span>--<span class="fret">3</span>--<span class="fret">4</span>---
+<span class="string">G|</span>---<span class="fret">1</span>--<span class="fret">1</span>--<span class="fret">1</span>--<span class="fret">1</span>--<span class="fret">1</span>--<span class="fret">1</span>--<span class="fret">2</span>--<span class="fret">2</span>--<span class="fret">2</span>--<span class="fret">2</span>--<span class="fret">2</span>--<span class="fret">2</span>--
+<span class="string">D|</span>----------------------<span class="fret">4</span>--<span class="fret">4</span>--<span class="fret">4</span>--<span class="fret">4</span>--<span class="fret">4</span>--<span class="fret">4</span>-
+<span class="string">A|</span>--------------------<span class="fret">0</span>--------<span class="fret">0</span>---------
+<span class="string">E|</span>-<span class="fret">0</span>--------<span class="fret">0</span>----------------------------</pre></div>
+         <div class="continuation">CONTINÚA</div>
+         <div class="tab-viewport" tabindex="0" aria-label="Continuación del pasaje 1"><pre class="tab"><span class="string">e|</span><span class="fret">9</span>--<span class="fret">9</span>--<span class="fret">9</span>--<span class="fret">9</span>--<span class="fret">11</span>--<span class="fret">9</span>---|
+<span class="string">B|</span>-<span class="fret">7</span>--<span class="fret">7</span>--<span class="fret">7</span>--<span class="fret">7</span>---<span class="fret">7</span>--<span class="fret">7</span>--|
+<span class="string">G|</span>--<span class="fret">8</span>--<span class="fret">8</span>--<span class="fret">8</span>--<span class="fret">8</span>---<span class="fret">8</span>--<span class="fret">8</span>-|
+<span class="string">D|</span>--------------------|
+<span class="string">A|</span>--------------------|
+<span class="string">E|</span><span class="fret">7</span>--------<span class="fret">7</span>----------|</pre></div>
+      </article>
+      <article class="passage"><div class="passage-heading"><h3>Pasaje 2</h3><span>2 de 3</span></div>
+         <div class="tab-viewport" tabindex="0" aria-label="Tablatura del pasaje 2, primera línea. Desliza horizontalmente si hace falta"><pre class="tab"><span class="string">e|</span>-<span class="fret">9</span>--<span class="fret">7</span>--<span class="fret">7</span>--<span class="fret">7</span>--<span class="fret">9</span>--<span class="fret">11</span>---<span class="fret">12</span>--<span class="fret">12</span>--<span class="fret">12</span>--<span class="fret">12</span>--<span class="fret">11</span>
+<span class="string">B|</span>--<span class="fret">9</span>--<span class="fret">9</span>--<span class="fret">9</span>--<span class="fret">9</span>--<span class="fret">9</span>---<span class="fret">9</span>----<span class="fret">9</span>---<span class="fret">9</span>---<span class="fret">9</span>---<span class="fret">9</span>---
+<span class="string">G|</span>---<span class="fret">9</span>--<span class="fret">9</span>--<span class="fret">9</span>--<span class="fret">9</span>--<span class="fret">9</span>---<span class="fret">9</span>----<span class="fret">9</span>---<span class="fret">9</span>---<span class="fret">9</span>---<span class="fret">9</span>--
+<span class="string">D|</span>---------------------------------------
+<span class="string">A|</span>---------------------------------------
+<span class="string">E|</span>-<span class="fret">0</span>--------<span class="fret">0</span>----------<span class="fret">0</span>-----------<span class="fret">0</span>-----</pre></div>
+         <div class="continuation">CONTINÚA</div>
+         <div class="tab-viewport" tabindex="0" aria-label="Continuación del pasaje 2"><pre class="tab"><span class="string">e|</span>--<span class="fret">10</span>-------|
+<span class="string">B|</span><span class="fret">9</span>---<span class="fret">9</span>------|
+<span class="string">G|</span>-<span class="fret">9</span>---<span class="fret">9</span>-----|
+<span class="string">D|</span>-----------|
+<span class="string">A|</span>-----------|
+<span class="string">E|</span>-----------|</pre></div>
+      </article>
+      <article class="passage"><div class="passage-heading"><h3>Pasaje 3</h3><span>3 de 3</span></div>
+         <div class="tab-viewport" tabindex="0" aria-label="Tablatura del pasaje 3, primera línea. Desliza horizontalmente si hace falta"><pre class="tab"><span class="string">e|</span>-<span class="fret">9</span>--<span class="fret">9</span>--<span class="fret">9</span>--<span class="fret">9</span>--<span class="fret">7</span>--<span class="fret">5</span>---<span class="fret">4</span>--<span class="fret">4</span>--<span class="fret">4</span>--<span class="fret">5</span>--<span class="fret">2</span>---<span class="fret">0</span>--
+<span class="string">B|</span>--<span class="fret">5</span>--<span class="fret">5</span>--<span class="fret">5</span>--<span class="fret">5</span>--<span class="fret">5</span>--<span class="fret">5</span>---<span class="fret">4</span>--<span class="fret">4</span>--<span class="fret">4</span>--<span class="fret">4</span>--<span class="fret">4</span>---<span class="fret">0</span>-
+<span class="string">G|</span>---<span class="fret">6</span>--<span class="fret">6</span>--<span class="fret">6</span>--<span class="fret">6</span>--<span class="fret">6</span>--<span class="fret">6</span>---<span class="fret">2</span>--<span class="fret">2</span>--<span class="fret">2</span>--<span class="fret">2</span>--<span class="fret">2</span>---<span class="fret">1</span>
+<span class="string">D|</span>------------------------------------<span class="fret">2</span>--
+<span class="string">A|</span>-<span class="fret">0</span>--------<span class="fret">0</span>---------<span class="fret">2</span>------------------
+<span class="string">E|</span>---------------------------------------</pre></div>
+         <div class="continuation">CONTINÚA</div>
+         <div class="tab-viewport" tabindex="0" aria-label="Continuación del pasaje 3"><pre class="tab"><span class="string">e|</span><span class="fret">0</span>--<span class="fret">0</span>---<span class="fret">0</span>--|
+<span class="string">B|</span>-<span class="fret">0</span>--<span class="fret">0</span>-----|
+<span class="string">G|</span>--<span class="fret">1</span>--<span class="fret">1</span>----|
+<span class="string">D|</span>----------|
+<span class="string">A|</span><span class="fret">2</span>---------|
+<span class="string">E|</span>---<span class="fret">4</span>---<span class="fret">0</span>--|</pre></div>
+      </article>
+    </section>
+<section class="section" id="final" aria-labelledby="title-final">
+      <div class="section-title"><div><p class="eyebrow">SECCIÓN 3</p><h2 id="title-final">Final: primera parte</h2></div><span class="repeat">UNA VEZ</span></div>
+      <p class="section-description">Vuelve a tocar los tres pasajes de la primera parte, solo una vez.</p>
+      <article class="passage"><div class="passage-heading"><h3>Pasaje 1</h3><span>1 de 3</span></div>
+         <div class="tab-viewport" tabindex="0" aria-label="Tablatura del pasaje 1, primera línea. Desliza horizontalmente si hace falta"><pre class="tab"><span class="string">e|</span>-<span class="fret">7</span>--<span class="fret">7</span>--<span class="fret">7</span>--<span class="fret">7</span>--<span class="fret">5</span>--<span class="fret">3</span>--<span class="fret">3</span>--<span class="fret">2</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">3</span>--<span class="fret">7</span>--<span class="fret">12</span>
+<span class="string">B|</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>---
+<span class="string">G|</span>---<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--
+<span class="string">D|</span>---------------------------------------
+<span class="string">A|</span>---------------------------------------
+<span class="string">E|</span>-<span class="fret">0</span>--------<span class="fret">0</span>--------<span class="fret">0</span>--------<span class="fret">0</span>--------<span class="fret">0</span>-</pre></div>
+         <div class="continuation">CONTINÚA</div>
+         <div class="tab-viewport" tabindex="0" aria-label="Continuación del pasaje 1"><pre class="tab"><span class="string">e|</span>--<span class="fret">12</span>--<span class="fret">12</span>--<span class="fret">12</span>----|
+<span class="string">B|</span><span class="fret">0</span>---<span class="fret">0</span>---<span class="fret">0</span>---<span class="fret">0</span>---|
+<span class="string">G|</span>-<span class="fret">0</span>---<span class="fret">0</span>---<span class="fret">0</span>---<span class="fret">0</span>--|
+<span class="string">D|</span>----------------|
+<span class="string">A|</span>----------------|
+<span class="string">E|</span>----------<span class="fret">0</span>-----|</pre></div>
+      </article>
+      <article class="passage"><div class="passage-heading"><h3>Pasaje 2</h3><span>2 de 3</span></div>
+         <div class="tab-viewport" tabindex="0" aria-label="Tablatura del pasaje 2, primera línea. Desliza horizontalmente si hace falta"><pre class="tab"><span class="string">e|</span>-<span class="fret">10</span>--<span class="fret">8</span>---<span class="fret">8</span>--<span class="fret">7</span>--<span class="fret">5</span>--<span class="fret">5</span>--<span class="fret">7</span>--<span class="fret">8</span>--<span class="fret">7</span>--<span class="fret">8</span>--<span class="fret">7</span>--<span class="fret">11</span>-
+<span class="string">B|</span>---<span class="fret">0</span>--<span class="fret">0</span>---<span class="fret">5</span>--<span class="fret">5</span>--<span class="fret">5</span>--<span class="fret">5</span>--<span class="fret">5</span>--<span class="fret">5</span>--<span class="fret">7</span>--<span class="fret">7</span>--<span class="fret">7</span>---<span class="fret">7</span>
+<span class="string">G|</span>----<span class="fret">0</span>--<span class="fret">0</span>---<span class="fret">5</span>--<span class="fret">5</span>--<span class="fret">5</span>--<span class="fret">5</span>--<span class="fret">5</span>--<span class="fret">5</span>--<span class="fret">8</span>--<span class="fret">8</span>--<span class="fret">8</span>---
+<span class="string">D|</span>---------------------------------------
+<span class="string">A|</span>---------<span class="fret">0</span>-----------------------------
+<span class="string">E|</span>-<span class="fret">0</span>----------------<span class="fret">0</span>--------<span class="fret">7</span>--------<span class="fret">7</span>--</pre></div>
+         <div class="continuation">CONTINÚA</div>
+         <div class="tab-viewport" tabindex="0" aria-label="Continuación del pasaje 2"><pre class="tab"><span class="string">e|</span>-<span class="fret">8</span>--<span class="fret">7</span>----|
+<span class="string">B|</span>--<span class="fret">7</span>--<span class="fret">7</span>---|
+<span class="string">G|</span><span class="fret">8</span>--<span class="fret">8</span>--<span class="fret">8</span>--|
+<span class="string">D|</span>---------|
+<span class="string">A|</span>---------|
+<span class="string">E|</span>---------|</pre></div>
+      </article>
+      <article class="passage"><div class="passage-heading"><h3>Pasaje 3</h3><span>3 de 3</span></div>
+         <div class="tab-viewport" tabindex="0" aria-label="Tablatura del pasaje 3, primera línea. Desliza horizontalmente si hace falta"><pre class="tab"><span class="string">e|</span>-<span class="fret">7</span>--<span class="fret">5</span>--<span class="fret">3</span>--<span class="fret">3</span>--<span class="fret">2</span>--<span class="fret">0</span>---<span class="fret">2</span>--<span class="fret">2</span>--<span class="fret">2</span>--<span class="fret">2</span>--<span class="fret">3</span>--<span class="fret">2</span>---
+<span class="string">B|</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>---<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--
+<span class="string">G|</span>---<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>---<span class="fret">2</span>--<span class="fret">2</span>--<span class="fret">2</span>--<span class="fret">2</span>--<span class="fret">2</span>--<span class="fret">2</span>-
+<span class="string">D|</span>-----------------------------<span class="fret">1</span>---------
+<span class="string">A|</span>--------------------<span class="fret">2</span>------------------
+<span class="string">E|</span>-<span class="fret">0</span>--------<span class="fret">0</span>----------------------------</pre></div>
+         <div class="continuation">CONTINÚA</div>
+         <div class="tab-viewport" tabindex="0" aria-label="Continuación del pasaje 3"><pre class="tab"><span class="string">e|</span><span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>---<span class="fret">0</span>-|
+<span class="string">B|</span>-<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>----|
+<span class="string">G|</span>--<span class="fret">0</span>--<span class="fret">0</span>--<span class="fret">0</span>---|
+<span class="string">D|</span><span class="fret">2</span>-----------|
+<span class="string">A|</span>---<span class="fret">2</span>--------|
+<span class="string">E|</span>------<span class="fret">3</span>---<span class="fret">0</span>-|</pre></div>
+      </article>
+    </section>
+</main>
+<footer class="footer">Tablatura aportada por D.A.R.C. · <a href="#inicio">Volver al inicio ↑</a></footer>
+<script>
+(function(){
+  var size=15;
+  var down=document.getElementById('minus');
+  var up=document.getElementById('plus');
+  function setSize(n){size=Math.min(25,Math.max(11,n));document.documentElement.style.setProperty('--tab-size',size+'px');}
+  down.addEventListener('click',function(){setSize(size-1)});
+  up.addEventListener('click',function(){setSize(size+1)});
+})();
+</script>
+</body>
+</html>
